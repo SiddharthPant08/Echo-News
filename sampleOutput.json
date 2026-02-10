@@ -1,0 +1,58 @@
+{
+    "status": "ok",
+    "totalResults": 4,
+    "articles": [
+        {
+            "source": {
+                "id": "bbc-sport",
+                "name": "BBC Sport"
+            },
+            "author": null,
+            "title": "Sri Lanka vs England LIVE: Third ODI, Colombo - cricket score & updates",
+            "description": "England face Sri Lanka in the third and final one-day international in Colombo - follow live scores and updates.",
+            "url": "http://www.bbc.co.uk/sport/cricket/live/c9dxdz9jlz2t",
+            "urlToImage": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/abd6/live/5ceb4c20-fb5d-11f0-a47f-d352a7d9988a.jpg",
+            "publishedAt": "2026-01-27T09:07:30.6490139Z",
+            "content": "Sri Lanka: Pathum Nissanka, Kamil Mishara, Kusal Mendis (wk), Dhananjaya de Silva, Charith Asalanka (c), Janith Liyanage, Pavan Rathnayake, Dunith Wellalage, Wanindu Hasaranga, Jeffrey Vandersay, Asi… [+173 chars]"
+        },
+        {
+            "source": {
+                "id": "google-news-in",
+                "name": "Google News (India)"
+            },
+            "author": null,
+            "title": "‘Accident’ that wasn’t: Bengaluru techie crashes SUV twice to finish off friend; cops uncover chilling da - Times of India",
+            "description": "<ol><li>‘Accident’ that wasn’t: Bengaluru techie crashes SUV twice to finish off friend; cops uncover chilling da  Times of India\r\n</li><li>Cricket, Beer, Fight Over Lighter And Then Death In Bengaluru Car Crash  NDTV\r\n</li><li>Man killed after being dragged …",
+            "url": "https://accounts.google.com/v3/signin/confirmidentifier",
+            "urlToImage": null,
+            "publishedAt": "2026-01-27T00:19:00+00:00",
+            "content": "<ol><li>‘Accident’ that wasn’t: Bengaluru techie crashes SUV twice to finish off friend; cops uncover chilling da  Times of India\r\n</li><li>Cricket, Beer, Fight Over Lighter And Then Death In Bengalu… [+354 chars]"
+        },
+        {
+            "source": {
+                "id": "espn-cric-info",
+                "name": "ESPN Cric Info"
+            },
+            "author": null,
+            "title": "PCB hands Umar Akmal three-year ban from all cricket | ESPNcricinfo.com",
+            "description": "Penalty after the batsman pleaded guilty to not reporting corrupt approaches | ESPNcricinfo.com",
+            "url": "http://www.espncricinfo.com/story/_/id/29103103/pcb-hands-umar-akmal-three-year-ban-all-cricket",
+            "urlToImage": "https://a4.espncdn.com/combiner/i?img=%2Fi%2Fcricket%2Fcricinfo%2F1099495_800x450.jpg",
+            "publishedAt": "2020-04-27T11:41:47Z",
+            "content": "Umar Akmal's troubled cricket career has hit its biggest roadblock yet, with the PCB handing him a ban from all representative cricket for three years after he pleaded guilty of failing to report det… [+1506 chars]"
+        },
+        {
+            "source": {
+                "id": "espn-cric-info",
+                "name": "ESPN Cric Info"
+            },
+            "author": null,
+            "title": "What we learned from watching the 1992 World Cup final in full again | ESPNcricinfo.com",
+            "description": "Wides, lbw calls, swing - plenty of things were different in white-ball cricket back then | ESPNcricinfo.com",
+            "url": "http://www.espncricinfo.com/story/_/id/28970907/learned-watching-1992-world-cup-final-full-again",
+            "urlToImage": "https://a4.espncdn.com/combiner/i?img=%2Fi%2Fcricket%2Fcricinfo%2F1219926_1296x729.jpg",
+            "publishedAt": "2020-03-30T15:26:05Z",
+            "content": "Last week, we at ESPNcricinfo did something we have been thinking of doing for eight years now: pretend-live ball-by-ball commentary for a classic cricket match. We knew the result, yes, but we tried… [+6823 chars]"
+        }
+    ]
+}
